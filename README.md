@@ -2,7 +2,15 @@
 
 Prism uses [GNOME Prism’s](https://github.com/zachfeldman/gnome-prism) black canvas, lavender borders and orange highlights. Dark violet panels separate toolbars from content. Selected text stays white on plum, with an 11:1 contrast ratio.
 
-![Prism 4K with Foot, Fastfetch and btop](preview.png)
+## Desktop previews
+
+These 4K mockups use Prism’s wallpaper, fonts and themed icons. Open any image for the full 3840 × 2160 view.
+
+![Folio floating beside the glass prism wallpaper with the dock visible](.github/previews/Prism-files.png)
+
+| Tiled workspace | Clean desktop |
+| --- | --- |
+| ![Obsidian on the left with Folio and Foot tiled on the right](.github/previews/Prism-work.png) | ![Facets wallpaper with the Omarchy bar and themed dock icons](.github/previews/Prism-desktop.png) |
 
 ## Install on Omarchy 4.6
 
@@ -72,8 +80,14 @@ fastfetch -c ~/.config/omarchy/themes/obsidian/prism.jsonc
 
 [Facets](backgrounds/00-facets.png) and [Umbra](backgrounds/01-umbra.png) are 3840 × 2160 PNGs. Cycle with `omarchy-theme-bg-next`. The theme leaves your monitor resolution and scale alone.
 
+## Terminal capture
+
+![Prism 4K with Foot, Fastfetch and btop](preview.png)
+
+This 4K screenshot shows Foot, Starship, Fastfetch and btop on a headless Sway display at 2× scale with JetBrainsMono Nerd Font at 12 pt. The theme leaves window layout and font size to the user.
+
 ## Verification
 
 Tested the official Omarchy 4.6.0, 4.6.1 and 4.6.2 theme switchers in isolated home directories. Checks covered all 23 template outputs, four terminal palettes, Foot configuration loading, both themed icon sets, tmux, Qt colors, Obsidian vault sync, Pi, Herdr, Claude Code, T3 Code, Fcitx and GTK stylesheet parsing and removal. The theme uses [Omarchy’s supported theme format](https://github.com/basecamp/omarchy/blob/v4.6.2/manual/43-making-your-own-theme.md).
 
-The preview is a 4K capture of Foot, Starship, Fastfetch and btop on a headless Sway display at 2× scale with JetBrainsMono Nerd Font at 12 pt. The theme leaves window layout and font size to the user. Testing did not include a full Hyprland desktop, every application UI, hardware lighting or a reboot.
+Testing did not include a full Hyprland desktop, every application UI, hardware lighting or a reboot.
