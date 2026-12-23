@@ -1,0 +1,35 @@
+/* GTK 3 widgets that use the standard theme color names. */
+@define-color theme_bg_color #100e16;
+@define-color theme_fg_color #e3ddf1;
+@define-color theme_base_color #000000;
+@define-color theme_text_color #e3ddf1;
+@define-color theme_selected_bg_color #463362;
+@define-color theme_selected_fg_color #ffffff;
+@define-color borders #534664;
+@define-color link_color #bda7f0;
+@define-color warning_color #ffc47a;
+@define-color error_color #ff716f;
+@define-color success_color #79ddb4;
+
+window.background, headerbar, menubar, menu, popover, .sidebar {
+  background-color: @theme_bg_color;
+  background-image: none;
+  color: @theme_fg_color;
+  border-color: @borders;
+}
+.view, treeview.view, textview text, entry, list {
+  color: @theme_text_color;
+  background-color: @theme_base_color;
+  caret-color: #ff7447;
+}
+entry:focus, button:focus { border-color: #ff7447; }
+entry selection, textview text selection, .view:selected, row:selected, menuitem:hover {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+}
+button.suggested-action, switch:checked, progressbar progress {
+  background-image: none;
+  background-color: #bda7f0;
+  border-color: #bda7f0;
+  color: #000000;
+}

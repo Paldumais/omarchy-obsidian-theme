@@ -1,0 +1,32 @@
+/* GTK 4.16+ and applications using libadwaita color variables. */
+:root {
+  --accent-color: #bda7f0;
+  --accent-bg-color: #bda7f0;
+  --accent-fg-color: #000000;
+  --window-bg-color: #100e16;
+  --window-fg-color: #e3ddf1;
+  --view-bg-color: #000000;
+  --view-fg-color: #e3ddf1;
+  --headerbar-bg-color: #100e16;
+  --headerbar-fg-color: #e3ddf1;
+  --headerbar-backdrop-color: #08070b;
+  --sidebar-bg-color: #100e16;
+  --sidebar-fg-color: #e3ddf1;
+  --sidebar-backdrop-color: #08070b;
+  --secondary-sidebar-bg-color: #191919;
+  --secondary-sidebar-fg-color: #e3ddf1;
+  --card-bg-color: #292337;
+  --card-fg-color: #e3ddf1;
+  --dialog-bg-color: #100e16;
+  --dialog-fg-color: #e3ddf1;
+  --popover-bg-color: #191919;
+  --popover-fg-color: #e3ddf1;
+  --success-color: #79ddb4;
+  --warning-color: #ffc47a;
+  --error-color: #ff716f;
+  --destructive-color: #ff716f;
+  --destructive-bg-color: #ff716f;
+  --destructive-fg-color: #000000;
+}
+entry, textview { caret-color: #ff7447; }
+selection { background-color: #463362; color: #ffffff; }
